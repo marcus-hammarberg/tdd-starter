@@ -107,3 +107,4 @@ But I have implemented a few cases that one often stumble upon when first starte
 1. [Fibonacci kata](./fibo/) here's another kata that helps us to understand the basics of TDD
 1. [FizzBuzz react](./fizzBuzzReact/) a simple React component that uses the React framework (in a simple website). It shows how to test components as units
 1. [Refactoring an un-testable code base](./rebelPayloadCalculator/) refactor a function that calls an external API to be testable without IO.
+1. [Dependency injection](./di/) - I noticed that the rebel Payload calculator was doing to many things at once. This is an easier step up from pure functions, showing very basic dependency injection
